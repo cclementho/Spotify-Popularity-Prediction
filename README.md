@@ -26,6 +26,6 @@ The key takeaway: **what makes a song popular has more to do with the artist, pl
 
 [Spotify Tracks Dataset](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset) — 114,000 tracks across 114 genres
 
-## Tools
+## Tools Used
 
 Python, pandas, matplotlib, seaborn, scikit-learn
