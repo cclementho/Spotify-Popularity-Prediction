@@ -90,7 +90,7 @@ st.sidebar.title("🎵 Spotify Predictor")
 page = st.sidebar.radio("Navigate", ["Explore the Data", "Predict Popularity", "Key Findings"])
 st.sidebar.markdown("---")
 st.sidebar.markdown(
-    "Built by **Clement** · [GitHub](https://github.com/) · "
+    "Built by **Clement** · [GitHub](https://github.com/cclementho) · "
     "[Dataset](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset)"
 )
 
